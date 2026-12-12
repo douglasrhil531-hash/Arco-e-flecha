@@ -1,0 +1,24 @@
+# Arco e Flecha 3D — projeto Android
+
+O jogo original foi mantido e preparado como aplicação web instalável e como base para gerar um APK Android.
+
+## Testar no celular
+- Para testar rapidamente, abra `www/index.html` em um navegador moderno. Como o jogo usa Three.js e fontes por CDN, mantenha a internet ligada.
+- Para instalar como PWA, publique o conteúdo da pasta `www` em um site HTTPS e abra esse endereço no Chrome Android. Use o menu do Chrome > **Instalar app** ou **Adicionar à tela inicial**.
+
+## Gerar o APK com Capacitor
+É necessário um computador com Node.js LTS e Android Studio/Android SDK:
+1. Extraia este ZIP.
+2. Abra um terminal na pasta `arco-e-flecha-android`.
+3. Execute `npm install`.
+4. Execute `npx cap add android`.
+5. Execute `npx cap sync android`.
+6. Execute `npx cap open android`.
+7. No Android Studio, aguarde a sincronização do Gradle e escolha **Build > Build Bundle(s) / APK(s) > Build APK(s)**.
+
+O APK de depuração costuma aparecer em `android/app/build/outputs/apk/debug/app-debug.apk`.
+
+## Observações
+- Este ZIP é o projeto-fonte preparado; ele ainda não é um APK compilado.
+- A primeira execução precisa de internet para carregar a biblioteca Three.js e, opcionalmente, as fontes. O service worker guarda recursos do site/CDN após o primeiro carregamento quando o navegador permite.
+- A geração final do APK exige Android SDK/Gradle, que não estão incluídos neste ZIP.
