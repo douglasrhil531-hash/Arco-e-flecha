@@ -1,0 +1,8 @@
+{
+  "appId": "com.jogos.arcoeflecha",
+  "appName": "Arco e Flecha 3D",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
