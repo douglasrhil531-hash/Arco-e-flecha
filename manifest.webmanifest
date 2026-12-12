@@ -1,0 +1,19 @@
+{
+  "name": "Arco e Flecha 3D",
+  "short_name": "Arco 3D",
+  "description": "Jogo 3D de tiro com arco",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#16211a",
+  "theme_color": "#1f6f78",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
